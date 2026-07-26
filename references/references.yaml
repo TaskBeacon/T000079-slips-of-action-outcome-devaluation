@@ -1,0 +1,109 @@
+task_id: T000079
+generated_at: '2026-07-26T16:31:58Z'
+selection_policy: tiered_mix_high_impact_plus_high_citation_open_access
+citation_threshold: 100
+papers:
+- id: W2146676986
+  title: Disruption in the Balance Between Goal-Directed Behavior and Habit Learning
+    in Obsessive-Compulsive Disorder
+  authors:
+  - Claire M. Gillan
+  - Martina Papmeyer
+  - Sharon Morein-Zamir
+  - Barbara J. Sahakian
+  - Naomi A. Fineberg
+  - Trevor W. Robbins
+  - Sanne de Wit
+  year: 2011
+  journal: American Journal of Psychiatry
+  doi_or_url: https://doi.org/10.1176/appi.ajp.2011.10071062
+  citation_count: 615
+  is_high_impact: true
+  open_access: true
+  used_for:
+  - canonical_task_workflow
+  - training_scoring
+  - outcome_devaluation_test
+  - slips_of_action_timing
+  - fruit_box_stimuli
+  parameter_bindings:
+    training_blocks: 6
+    training_trials_per_block: 12
+    slips_blocks: 6
+    slips_trials_per_block: 24
+    devaluation_overview_s: 10
+    slips_response_window_s: 1
+    slips_iti_s: 1
+  notes: Primary protocol source and high-impact anchor.
+- id: W2086685463
+  title: Corticostriatal Connectivity Underlies Individual Differences in the Balance
+    between Habitual and Goal-Directed Action Control
+  authors:
+  - Sanne de Wit
+  - Poppy Watson
+  - Helga A. Harsay
+  - Michael X. Cohen
+  - Irene van de Vijver
+  - K. Richard Ridderinkhof
+  year: 2012
+  journal: Journal of Neuroscience
+  doi_or_url: https://doi.org/10.1523/JNEUROSCI.1088-12.2012
+  citation_count: 381
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - fruit_box_stimuli
+  - slips_of_action_logic
+  - baseline_stimulus_devaluation_control
+  - difference_score
+  parameter_bindings: {}
+  notes: Supports the slips-versus-baseline comparison and outcome-value interpretation.
+- id: W2785310965
+  title: 'Shifting the Balance Between Goals and Habits: Five Failures in Experimental
+    Habit Induction'
+  authors:
+  - Sanne de Wit
+  - Merel Kindt
+  - Sarah L. Knot
+  - Aukje Verhoeven
+  - Trevor W. Robbins
+  - Julia Gasull-Camos
+  - M. Blair Evans
+  - Hira Mirza
+  - Claire M. Gillan
+  year: 2018
+  journal: 'Journal of Experimental Psychology: General'
+  doi_or_url: https://doi.org/10.1037/xge0000402
+  citation_count: 236
+  is_high_impact: true
+  open_access: true
+  used_for:
+  - standard_discrimination_variant
+  - extinction_test_rationale
+  - habit_induction_interpretation
+  parameter_bindings: {}
+  notes: Supports the standard-only six-pair adaptation and cautions against equating
+    all devaluation failures with habit strength.
+- id: W2162158577
+  title: Reliance on Habits at the Expense of Goal-Directed Control Following Dopamine
+    Precursor Depletion
+  authors:
+  - Sanne de Wit
+  - Holly R. Standing
+  - Elise E. DeVito
+  - Oliver J. Robinson
+  - K. Richard Ridderinkhof
+  - Trevor W. Robbins
+  - Barbara J. Sahakian
+  year: 2011
+  journal: Psychopharmacology
+  doi_or_url: https://doi.org/10.1007/s00213-011-2563-2
+  citation_count: 105
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - three_stage_validation
+  - devaluation_sensitivity
+  - slips_of_action_interpretation
+  parameter_bindings: {}
+  notes: Independent open-access application of the same task family.

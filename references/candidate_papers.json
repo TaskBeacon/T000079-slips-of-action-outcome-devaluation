@@ -1,0 +1,2052 @@
+[
+  {
+    "id": "W2149988893",
+    "title": "Psychology of Habit",
+    "authors": [
+      "Wendy Wood",
+      "Dennis R\u00fcnger"
+    ],
+    "year": 2015,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-122414-033417",
+    "citation_count": 1419,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1988699227",
+    "title": "Goals and Habits in the Brain",
+    "authors": [
+      "Raymond J. Dolan",
+      "Peter Dayan"
+    ],
+    "year": 2013,
+    "journal": "Neuron",
+    "doi_or_url": "https://doi.org/10.1016/j.neuron.2013.09.007",
+    "citation_count": 1031,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2039051284",
+    "title": "Disorders of compulsivity: a common bias towards learning habits",
+    "authors": [
+      "Valerie Voon",
+      "Katherine Derbyshire",
+      "Christian R\u00fcck",
+      "Mairi Irvine",
+      "Yulia Worbe",
+      "Jesper Enander",
+      "L R N Schreiber",
+      "Claire M. Gillan",
+      "Naomi Fineberg",
+      "Barbara J. Sahakian",
+      "Trevor W. Robbins",
+      "Neil A. Harrison"
+    ],
+    "year": 2014,
+    "journal": "Molecular Psychiatry",
+    "doi_or_url": "https://doi.org/10.1038/mp.2014.44",
+    "citation_count": 671,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1991174296",
+    "title": "Associative theories of goal-directed behaviour: a case for animal\u2013human translational models",
+    "authors": [
+      "Sanne Wit",
+      "Anthony Dickinson"
+    ],
+    "year": 2009,
+    "journal": "Psychological Research",
+    "doi_or_url": "https://doi.org/10.1007/s00426-009-0230-6",
+    "citation_count": 424,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2008005549",
+    "title": "Enhanced Avoidance Habits in Obsessive-Compulsive Disorder",
+    "authors": [
+      "Claire M. Gillan",
+      "Sharon Morein\u2010Zamir",
+      "Gonzalo P. Urcelay",
+      "Akeem Sule",
+      "Valerie Voon",
+      "Annemieke M. Apergis-Schoute",
+      "Naomi Fineberg",
+      "Barbara J. Sahakian",
+      "Trevor W. Robbins"
+    ],
+    "year": 2013,
+    "journal": "Biological Psychiatry",
+    "doi_or_url": "https://doi.org/10.1016/j.biopsych.2013.02.002",
+    "citation_count": 404,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2086685463",
+    "title": "Corticostriatal Connectivity Underlies Individual Differences in the Balance between Habitual and Goal-Directed Action Control",
+    "authors": [
+      "Sanne de Wit",
+      "Poppy Watson",
+      "Helga A. Harsay",
+      "Michael X Cohen",
+      "Irene van de Vijver",
+      "K. Richard Ridderinkhof"
+    ],
+    "year": 2012,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1088-12.2012",
+    "citation_count": 381,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2785310965",
+    "title": "Shifting the balance between goals and habits: Five failures in experimental habit induction.",
+    "authors": [
+      "Sanne de Wit",
+      "Merel Kindt",
+      "Sarah L. Knot",
+      "Aukje Verhoeven",
+      "Trevor W. Robbins",
+      "J\u00falia Gasull-Cam\u00f3s",
+      "M. Blair Evans",
+      "Hira Mirza",
+      "Claire M. Gillan"
+    ],
+    "year": 2018,
+    "journal": "Journal of Experimental Psychology General",
+    "doi_or_url": "https://doi.org/10.1037/xge0000402",
+    "citation_count": 236,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2190716946",
+    "title": "Fronto-striatal organization: Defining functional and microstructural substrates of behavioural flexibility",
+    "authors": [
+      "Laurel Morris",
+      "Prantik Kundu",
+      "Nicholas G. Dowell",
+      "Daisy J. Mechelmans",
+      "Pauline Favre",
+      "Michael A. Irvine",
+      "Trevor W. Robbins",
+      "Nathaniel D. Daw",
+      "Edward T. Bullmore",
+      "Neil A. Harrison",
+      "Valerie Voon"
+    ],
+    "year": 2015,
+    "journal": "Cortex",
+    "doi_or_url": "https://doi.org/10.1016/j.cortex.2015.11.004",
+    "citation_count": 204,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2523914621",
+    "title": "The Power of Goal-Directed Processes in the Causation of Emotional and Other Actions",
+    "authors": [
+      "Agnes Moors",
+      "Yannick Boddez",
+      "Jan De Houwer"
+    ],
+    "year": 2017,
+    "journal": "Emotion Review",
+    "doi_or_url": "https://doi.org/10.1177/1754073916669595",
+    "citation_count": 182,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2756509241",
+    "title": "Mapping Compulsivity in the DSM-5 Obsessive Compulsive and Related Disorders: Cognitive Domains, Neural Circuitry, and Treatment",
+    "authors": [
+      "Naomi Fineberg",
+      "Annemieke M. Apergis-Schoute",
+      "Matilde M. Vaghi",
+      "Paula Banca",
+      "Claire M. Gillan",
+      "Valerie Voon",
+      "Samuel R. Chamberlain",
+      "Eduardo Cinosi",
+      "Jemma Reid",
+      "Sonia Shahper",
+      "Edward T. Bullmore",
+      "Barbara J. Sahakian"
+    ],
+    "year": 2017,
+    "journal": "The International Journal of Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1093/ijnp/pyx088",
+    "citation_count": 182,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2162158577",
+    "title": "Reliance on habits at the expense of goal-directed control following dopamine precursor depletion",
+    "authors": [
+      "Sanne de Wit",
+      "Holly R. Standing",
+      "Elise E. DeVito",
+      "Oliver J. Robinson",
+      "K. Richard Ridderinkhof",
+      "Trevor W. Robbins",
+      "Barbara J. Sahakian"
+    ],
+    "year": 2011,
+    "journal": "Psychopharmacology",
+    "doi_or_url": "https://doi.org/10.1007/s00213-011-2563-2",
+    "citation_count": 105,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2006746363",
+    "title": "Characterizing the Associative Content of Brain Structures Involved in Habitual and Goal-Directed Actions in Humans: A Multivariate fMRI Study",
+    "authors": [
+      "Daniel McNamee",
+      "Mimi Liljeholm",
+      "Ondrej Zika",
+      "John P. O\u2019Doherty"
+    ],
+    "year": 2015,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.4677-14.2015",
+    "citation_count": 102,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2996609258",
+    "title": "Hierarchical Action Control: Adaptive Collaboration Between Actions and Habits",
+    "authors": [
+      "Bernard W. Balleine",
+      "Amir Dezfouli"
+    ],
+    "year": 2019,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2019.02735",
+    "citation_count": 96,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3195433036",
+    "title": "Linear reinforcement learning in planning, grid fields, and cognitive control",
+    "authors": [
+      "Payam Piray",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2021,
+    "journal": "Nature Communications",
+    "doi_or_url": "https://doi.org/10.1038/s41467-021-25123-3",
+    "citation_count": 90,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2884912572",
+    "title": "Conflicted between Goal-Directed and Habitual Control, an fMRI Investigation",
+    "authors": [
+      "Poppy Watson",
+      "Guido van Wingen",
+      "S. de Wit"
+    ],
+    "year": 2018,
+    "journal": "eNeuro",
+    "doi_or_url": "https://doi.org/10.1523/eneuro.0240-18.2018",
+    "citation_count": 87,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2045585479",
+    "title": "The Aristotelian conception of habit and its contribution to human neuroscience",
+    "authors": [
+      "Javier Bern\u00e1cer",
+      "Jos\u00e9 Ignacio Murillo"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2014.00883",
+    "citation_count": 76,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2804788078",
+    "title": "Stress-induced reliance on habitual behavior is moderated by cortisol reactivity",
+    "authors": [
+      "Tom Smeets",
+      "Peter van Ruitenbeek",
+      "Bart Hartogsveld",
+      "Conny W.E.M. Quaedflieg"
+    ],
+    "year": 2018,
+    "journal": "Brain and Cognition",
+    "doi_or_url": "https://doi.org/10.1016/j.bandc.2018.05.005",
+    "citation_count": 74,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2002279230",
+    "title": "Impairments in Goal-Directed Actions Predict Treatment Response to Cognitive-Behavioral Therapy in Social Anxiety Disorder",
+    "authors": [
+      "Gail A. Alvares",
+      "Bernard W. Balleine",
+      "Adam J. Guastella"
+    ],
+    "year": 2014,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0094778",
+    "citation_count": 66,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2784093442",
+    "title": "Impaired cognitive plasticity and goal-directed control in adolescent obsessive\u2013compulsive disorder",
+    "authors": [
+      "Julia Gottwald",
+      "Sanne de Wit",
+      "Annemieke M. Apergis-Schoute",
+      "Sharon Morein\u2010Zamir",
+      "Muzaffer Ka\u015fer",
+      "Francesca Cormack",
+      "Akeem Sule",
+      "Winifred Limmer",
+      "Anna Morris",
+      "Trevor W. Robbins",
+      "Barbara J. Sahakian"
+    ],
+    "year": 2018,
+    "journal": "Psychological Medicine",
+    "doi_or_url": "https://doi.org/10.1017/s0033291717003464",
+    "citation_count": 66,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2131803813",
+    "title": "Tryptophan Depletion Promotes Habitual over Goal-Directed Control of Appetitive Responding in Humans",
+    "authors": [
+      "Yulia Worbe",
+      "George Savulich",
+      "Sanne de Wit",
+      "Emilio Fern\u00e1ndez-Egea",
+      "Trevor W. Robbins"
+    ],
+    "year": 2015,
+    "journal": "The International Journal of Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1093/ijnp/pyv013",
+    "citation_count": 65,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2255822949",
+    "title": "Goal-Directed Decision Making with Spiking Neurons",
+    "authors": [
+      "Johannes Friedrich",
+      "M\u00e1t\u00e9 Lengyel"
+    ],
+    "year": 2016,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2854-15.2016",
+    "citation_count": 64,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2557614148",
+    "title": "Slips of Action and Sequential Decisions: A Cross-Validation Study of Tasks Assessing Habitual and Goal-Directed Action Control",
+    "authors": [
+      "Zsuzsika Sjoerds",
+      "Anja Dietrich",
+      "Lorenz Deserno",
+      "Sanne de Wit",
+      "Arno Villringer",
+      "Hans\u2010Jochen Heinze",
+      "Florian Schlagenhauf",
+      "Annette Horstmann"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnbeh.2016.00234",
+    "citation_count": 57,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2911799269",
+    "title": "Goal-Directed and Habitual Control in Smokers",
+    "authors": [
+      "Maartje Luijten",
+      "Claire M. Gillan",
+      "Sanne de Wit",
+      "Ingmar H. A. Franken",
+      "Trevor W. Robbins",
+      "Karen D. Ersche"
+    ],
+    "year": 2019,
+    "journal": "Nicotine & Tobacco Research",
+    "doi_or_url": "https://doi.org/10.1093/ntr/ntz001",
+    "citation_count": 53,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2605711728",
+    "title": "Stimulus Control Over Action for Food in Obese versus Healthy-weight Individuals",
+    "authors": [
+      "Poppy Watson",
+      "Re\u00ednout W. Wiers",
+      "Bernhard Hommel",
+      "Victor E. A. Gerdes",
+      "Sanne de Wit"
+    ],
+    "year": 2017,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2017.00580",
+    "citation_count": 52,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2767843796",
+    "title": "Sleep Deprivation Promotes Habitual Control over Goal-Directed Control: Behavioral and Neuroimaging Evidence",
+    "authors": [
+      "Jie Chen",
+      "Jie Liang",
+      "Xiao Lin",
+      "Yang Zhang",
+      "Yan Zhang",
+      "Lin L\u00fc",
+      "Jie Shi"
+    ],
+    "year": 2017,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1612-17.2017",
+    "citation_count": 52,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4361273505",
+    "title": "Pathways to the persistence of drug use despite its adverse consequences",
+    "authors": [
+      "Gavan P. McNally",
+      "Philip Jean-Richard-dit-Bressel",
+      "E. Zayra Millan",
+      "Andrew J. Lawrence"
+    ],
+    "year": 2023,
+    "journal": "Molecular Psychiatry",
+    "doi_or_url": "https://doi.org/10.1038/s41380-023-02040-z",
+    "citation_count": 52,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2974502830",
+    "title": "Reliance on model-based and model-free control in obesity",
+    "authors": [
+      "Lieneke Janssen",
+      "Florian P Mahner",
+      "Florian Schlagenhauf",
+      "Lorenz Deserno",
+      "Annette Horstmann"
+    ],
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/s41598-020-79929-0",
+    "citation_count": 50,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2911168833",
+    "title": "The Cognitive Drivers of Compulsive Eating Behavior",
+    "authors": [
+      "Naomi Kakoschke",
+      "Esther Aarts",
+      "Antonio Verdejo\u2010Garc\u00eda"
+    ],
+    "year": 2019,
+    "journal": "Frontiers in Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnbeh.2018.00338",
+    "citation_count": 46,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2044694835",
+    "title": "Impaired acquisition of goal-directed action in healthy aging",
+    "authors": [
+      "S. de Wit",
+      "Irene van de Vijver",
+      "K. Richard Ridderinkhof"
+    ],
+    "year": 2014,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-014-0288-5",
+    "citation_count": 42,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2105496648",
+    "title": "The Role of Habits and Motivation in Human Drug Addiction: A Reflection",
+    "authors": [
+      "Zsuzsika Sjoerds",
+      "Judy Luigjes",
+      "Wim van den Brink",
+      "Damiaan Denys",
+      "Murat Y\u00fccel"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Psychiatry",
+    "doi_or_url": "https://doi.org/10.3389/fpsyt.2014.00008",
+    "citation_count": 41,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2790688405",
+    "title": "Investigating the balance between goal-directed and habitual control in experimental and real-life settings",
+    "authors": [
+      "F. Linnebank",
+      "Merel Kindt",
+      "Sanne de Wit"
+    ],
+    "year": 2018,
+    "journal": "Learning & Behavior",
+    "doi_or_url": "https://doi.org/10.3758/s13420-018-0313-6",
+    "citation_count": 34,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2346117295",
+    "title": "Striatopallidal Neuron NMDA Receptors Control Synaptic Connectivity, Locomotor, and Goal-Directed Behaviors",
+    "authors": [
+      "Laurie Lambot",
+      "Elena Chaves Rodriguez",
+      "Delphine Houtteman",
+      "Yuquing Li",
+      "Serge N. Schiffmann",
+      "David Gall",
+      "Alban de Kerchove d\u2019Exaerde"
+    ],
+    "year": 2016,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2717-15.2016",
+    "citation_count": 33,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4392252446",
+    "title": "Characterizing Human Habits in the Lab",
+    "authors": [
+      "Stephan Nebe",
+      "Andr\u00e9 Kretzschmar",
+      "Maike C. Brandt",
+      "Philippe N. Tobler"
+    ],
+    "year": 2024,
+    "journal": "Collabra Psychology",
+    "doi_or_url": "https://doi.org/10.1525/collabra.92949",
+    "citation_count": 32,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1538363173",
+    "title": "Making Good on Good Intentions: The Critical Role of Motivation in Reducing Implicit Workplace Discrimination",
+    "authors": [
+      "Katharine T. Bartlett"
+    ],
+    "year": 2009,
+    "journal": "Duke Law Scholarship Repository (Duke University)",
+    "doi_or_url": "https://openalex.org/W1538363173",
+    "citation_count": 31,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2966584495",
+    "title": "Impairments in reinforcement learning do not explain enhanced habit formation in cocaine use disorder",
+    "authors": [
+      "Tsen Vei Lim",
+      "Rudolf N. Cardinal",
+      "George Savulich",
+      "P. Simon Jones",
+      "Ahmed A. Moustafa",
+      "Trevor W. Robbins",
+      "Karen D. Ersche"
+    ],
+    "year": 2019,
+    "journal": "Psychopharmacology",
+    "doi_or_url": "https://doi.org/10.1007/s00213-019-05330-z",
+    "citation_count": 31,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4404031924",
+    "title": "Leveraging cognitive neuroscience for making and breaking real-world habits",
+    "authors": [
+      "Eike Kofi Buabang",
+      "Kelly Rose Donegan",
+      "Parnian Rafei",
+      "Claire M. Gillan"
+    ],
+    "year": 2024,
+    "journal": "Trends in Cognitive Sciences",
+    "doi_or_url": "https://doi.org/10.1016/j.tics.2024.10.006",
+    "citation_count": 30,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2990986317",
+    "title": "Model-Based and Model-Free Social Cognition: Investigating the Role of Habit in Social Attitude Formation and Choice",
+    "authors": [
+      "Leor M. Hackel",
+      "Jeffrey J. Berg",
+      "Bj\u00f6rn Lindstr\u00f6m",
+      "David M. Amodio"
+    ],
+    "year": 2019,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2019.02592",
+    "citation_count": 30,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2808506010",
+    "title": "Causal role of the inferolateral prefrontal cortex in balancing goal-directed and habitual control of behavior",
+    "authors": [
+      "Mario Bogdanov",
+      "Jan E. Timmermann",
+      "Jan Gl\u00e4scher",
+      "Friedhelm C. Hummel",
+      "Lars Schwabe"
+    ],
+    "year": 2018,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/s41598-018-27678-6",
+    "citation_count": 29,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2624789916",
+    "title": "How Accumulated Real Life Stress Experience and Cognitive Speed Interact on Decision-Making Processes",
+    "authors": [
+      "Eva Friedel"
+    ],
+    "year": 2017,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2017.00302",
+    "citation_count": 29,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2552460474",
+    "title": "General Habit Propensity Relates to the Sensation Seeking Subdomain of Impulsivity But Not Obesity",
+    "authors": [
+      "Anja Dietrich",
+      "Sanne de Wit",
+      "Annette Horstmann"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnbeh.2016.00213",
+    "citation_count": 28,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3046313619",
+    "title": "Balancing Between Goal-Directed and Habitual Responding Following Acute Stress",
+    "authors": [
+      "Bart Hartogsveld",
+      "Peter van Ruitenbeek",
+      "Conny W.E.M. Quaedflieg",
+      "Tom Smeets"
+    ],
+    "year": 2020,
+    "journal": "Experimental Psychology (formerly Zeitschrift f\u00fcr Experimentelle Psychologie)",
+    "doi_or_url": "https://doi.org/10.1027/1618-3169/a000485",
+    "citation_count": 27,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2988199416",
+    "title": "Characterization of striatum-mediated behavior and neurochemistry in the DJ-1 knock-out rat model of Parkinson's disease",
+    "authors": [
+      "Danielle M. Giangrasso",
+      "Teri M. Furlong",
+      "Kristen A. Keefe"
+    ],
+    "year": 2019,
+    "journal": "Neurobiology of Disease",
+    "doi_or_url": "https://doi.org/10.1016/j.nbd.2019.104673",
+    "citation_count": 24,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4300689328",
+    "title": "The role of goal-directed and habitual processes in food consumption under stress after outcome devaluation with taste aversion.",
+    "authors": [
+      "Eike Kofi Buabang",
+      "Yannick Boddez",
+      "Oliver T. Wolf",
+      "Agnes Moors"
+    ],
+    "year": 2022,
+    "journal": "Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.1037/bne0000439",
+    "citation_count": 24,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3125055612",
+    "title": "Don\u2019t make a habit out of it: Impaired learning conditions can make goal-directed behavior seem habitual.",
+    "authors": [
+      "Eike Kofi Buabang",
+      "Yannick Boddez",
+      "Jan De Houwer",
+      "Agnes Moors"
+    ],
+    "year": 2021,
+    "journal": "Motivation Science",
+    "doi_or_url": "https://doi.org/10.1037/mot0000218",
+    "citation_count": 22,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4220791773",
+    "title": "Characterizing cerebral metabolite profiles in anorexia and bulimia nervosa and their associations with habitual behavior",
+    "authors": [
+      "Margaret L. Westwater",
+      "Alexander G. Murley",
+      "Kelly Diederen",
+      "T. Adrian Carpenter",
+      "Hisham Ziauddeen",
+      "Paul C. Fletcher"
+    ],
+    "year": 2022,
+    "journal": "Translational Psychiatry",
+    "doi_or_url": "https://doi.org/10.1038/s41398-022-01872-7",
+    "citation_count": 22,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2616349867",
+    "title": "Tourette syndrome research highlights 2015",
+    "authors": [
+      "Cheryl A Richards",
+      "Kevin J. Black"
+    ],
+    "year": 2016,
+    "journal": "F1000Research",
+    "doi_or_url": "https://doi.org/10.12688/f1000research.8769.1",
+    "citation_count": 21,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4286560760",
+    "title": "Investigating habits in humans with a symmetrical outcome-revaluation task",
+    "authors": [
+      "Poppy Watson",
+      "Thomas E. Gladwin",
+      "Aukje Verhoeven",
+      "S. de Wit"
+    ],
+    "year": 2022,
+    "journal": "Behavior Research Methods",
+    "doi_or_url": "https://doi.org/10.3758/s13428-022-01922-4",
+    "citation_count": 20,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3035624548",
+    "title": "Demonstrating and disrupting well-learned habits",
+    "authors": [
+      "Ahmet O. Ceceli",
+      "Catherine E. Myers",
+      "Elizabeth Tricomi"
+    ],
+    "year": 2020,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0234424",
+    "citation_count": 20,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4400807957",
+    "title": "Bad habits\u2013good goals? Meta-analysis and translation of the habit construct to alcoholism",
+    "authors": [
+      "Francesco Giannone",
+      "Claudia Ebrahimi",
+      "Tanja Endra\u00df",
+      "Anita C. Hansson",
+      "Florian Schlagenhauf",
+      "Wolfgang H. Sommer"
+    ],
+    "year": 2024,
+    "journal": "Translational Psychiatry",
+    "doi_or_url": "https://doi.org/10.1038/s41398-024-02965-1",
+    "citation_count": 19,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4395067863",
+    "title": "Compulsivity-related behavioral features of problematic usage of the internet: A scoping review of paradigms, progress, and perspectives",
+    "authors": [
+      "Lu Liu",
+      "Yuan\u2010Wei Yao",
+      "Xiaoyi Fang",
+      "Linxuan Xu",
+      "Meng-Jian Hu",
+      "Jintao Zhang",
+      "Marc N. Potenza"
+    ],
+    "year": 2024,
+    "journal": "Journal of Behavioral Addictions",
+    "doi_or_url": "https://doi.org/10.1556/2006.2024.00023",
+    "citation_count": 16,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4317933767",
+    "title": "Goal-directed and habitual decision making under stress in gambling disorder: An fMRI study",
+    "authors": [
+      "Tim van Timmeren",
+      "Payam Piray",
+      "Anna E. Goudriaan",
+      "Ruth J. van Holst"
+    ],
+    "year": 2023,
+    "journal": "Addictive Behaviors",
+    "doi_or_url": "https://doi.org/10.1016/j.addbeh.2023.107628",
+    "citation_count": 15,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4398237494",
+    "title": "Biased choice and incentive salience: Implications for addiction.",
+    "authors": [
+      "Mike E. Le Pelley",
+      "Poppy Watson",
+      "Re\u00ednout W. Wiers"
+    ],
+    "year": 2024,
+    "journal": "Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.1037/bne0000583",
+    "citation_count": 15,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4320521733",
+    "title": "Theory-driven computational models of drug addiction in humans: Fruitful or futile?",
+    "authors": [
+      "Tsen Vei Lim",
+      "Karen D. Ersche"
+    ],
+    "year": 2023,
+    "journal": "Addiction Neuroscience",
+    "doi_or_url": "https://doi.org/10.1016/j.addicn.2023.100066",
+    "citation_count": 15,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4313640839",
+    "title": "Impaired belief updating and devaluation in adult women with bulimia nervosa",
+    "authors": [
+      "Laura A. Berner",
+      "Vincenzo G. Fiore",
+      "Joanna Y. Chen",
+      "Angeline Krueger",
+      "Walter H. Kaye",
+      "Thalia Viranda",
+      "Sanne de Wit"
+    ],
+    "year": 2023,
+    "journal": "Translational Psychiatry",
+    "doi_or_url": "https://doi.org/10.1038/s41398-022-02257-6",
+    "citation_count": 13,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4388269133",
+    "title": "Habits and Persistent Food Restriction in Patients with Anorexia Nervosa: A Scoping Review",
+    "authors": [
+      "Ismara Santos Rocha Concei\u00e7\u00e3o",
+      "David Garc\u00eda\u2010Burgos",
+      "Patr\u00edcia Fortes Cavalcanti de Mac\u00eado",
+      "Carina M\u00e1rcia Magalh\u00e3es Nepomuceno",
+      "Emile Miranda Pereira",
+      "Carla de Magalh\u00e3es Cunha",
+      "Camila Duarte Ferreira Ribeiro",
+      "M\u00f4nica Leila Portela de Santana"
+    ],
+    "year": 2023,
+    "journal": "Behavioral Sciences",
+    "doi_or_url": "https://doi.org/10.3390/bs13110883",
+    "citation_count": 10,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4361222180",
+    "title": "Can the Brain Strategically Go on Automatic Pilot? The Effect of If\u2013Then Planning on Behavioral Flexibility",
+    "authors": [
+      "Tim van Timmeren",
+      "John P. O\u2019Doherty",
+      "Nad\u017ea D\u017einalija",
+      "Sanne de Wit"
+    ],
+    "year": 2023,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/jocn_a_01990",
+    "citation_count": 9,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4388854416",
+    "title": "A novel free-operant framework enables experimental habit induction in humans",
+    "authors": [
+      "Rani Gera",
+      "Segev Barak",
+      "Tom Sch\u00f6nberg"
+    ],
+    "year": 2023,
+    "journal": "Behavior Research Methods",
+    "doi_or_url": "https://doi.org/10.3758/s13428-023-02263-6",
+    "citation_count": 9,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4316041331",
+    "title": "Interaction between habits as action sequences and goal-directed behavior under time pressure",
+    "authors": [
+      "Sascha Fr\u00f6lich",
+      "Marlon Esmeyer",
+      "Tanja Endra\u00df",
+      "Michael N. Smolka",
+      "Stefan J. Kiebel"
+    ],
+    "year": 2023,
+    "journal": "Frontiers in Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnins.2022.996957",
+    "citation_count": 9,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4318826251",
+    "title": "Individual Differences in Corticostriatal White-matter Tracts Predict Successful Daily-life Routine Formation",
+    "authors": [
+      "Irene van de Vijver",
+      "Aukje Verhoeven",
+      "Sanne de Wit"
+    ],
+    "year": 2023,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/jocn_a_01967",
+    "citation_count": 8,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3211527111",
+    "title": "Impaired Formation and Expression of Goal-Directed and Habitual Control in Parkinson\u2019s Disease",
+    "authors": [
+      "Taomian Mi",
+      "Wei Zhang",
+      "Martin J. McKeown",
+      "Piu Chan"
+    ],
+    "year": 2021,
+    "journal": "Frontiers in Aging Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnagi.2021.734807",
+    "citation_count": 8,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4389069592",
+    "title": "Making and breaking habits: Revisiting the definitions and behavioral factors that influence habits in animals",
+    "authors": [
+      "Sophia N. Handel",
+      "Rachel J. Smith"
+    ],
+    "year": 2023,
+    "journal": "Journal of the Experimental Analysis of Behavior",
+    "doi_or_url": "https://doi.org/10.1002/jeab.889",
+    "citation_count": 8,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4310960005",
+    "title": "Instant habits versus flexible tenacity: Do implementation intentions accelerate habit formation?",
+    "authors": [
+      "Tim van Timmeren",
+      "Sanne de Wit"
+    ],
+    "year": 2022,
+    "journal": "Quarterly Journal of Experimental Psychology",
+    "doi_or_url": "https://doi.org/10.1177/17470218221147024",
+    "citation_count": 8,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3112696702",
+    "title": "An experimental test of the habit-goal framework: Depressive rumination is associated with heightened habitual characteristics of negative thinking but not habit-directed behavior control",
+    "authors": [
+      "Kristj\u00e1n Helgi Hjartarson",
+      "\u00cdvar Snorrason",
+      "\u00c1g\u00fasta Fri\u00f0riksd\u00f3ttir",
+      "Brynja Bj\u00f6rk \u00de\u00f3rsd\u00f3ttir",
+      "N\u00edna Bj\u00f6rg Arnarsd\u00f3ttir",
+      "Ragnar Olafsson"
+    ],
+    "year": 2020,
+    "journal": "Journal of Experimental Psychopathology",
+    "doi_or_url": "https://doi.org/10.1177/2043808720977168",
+    "citation_count": 7,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4387931201",
+    "title": "Relating different perspectives on how outcomes of behavior influence behavior",
+    "authors": [
+      "Jan De Houwer",
+      "Martin Finn",
+      "Yannick Boddez",
+      "Sean Hughes",
+      "J. David Cummins"
+    ],
+    "year": 2023,
+    "journal": "Journal of the Experimental Analysis of Behavior",
+    "doi_or_url": "https://doi.org/10.1002/jeab.887",
+    "citation_count": 7,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4392474025",
+    "title": "A Sequential Sampling Approach to the Integration of Habits and Goals",
+    "authors": [
+      "Chao Zhang",
+      "Arlette van Wissen",
+      "Ron Dotsch",
+      "Dani\u00ebl Lakens",
+      "Wijnand A. IJsselsteijn"
+    ],
+    "year": 2024,
+    "journal": "Computational Brain & Behavior",
+    "doi_or_url": "https://doi.org/10.1007/s42113-024-00199-4",
+    "citation_count": 7,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4410376573",
+    "title": "Critical Review of the Habit Theory in Substance Use Disorder and Application of Moors' Goal-Directed Theory",
+    "authors": [
+      "Eike Kofi Buabang",
+      "Massimo K\u00f6ster",
+      "Lee Hogarth",
+      "Agnes Moors"
+    ],
+    "year": 2025,
+    "journal": "Current Addiction Reports",
+    "doi_or_url": "https://doi.org/10.1007/s40429-025-00651-w",
+    "citation_count": 5,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4410107237",
+    "title": "Studying human habit formation through motor sequence learning",
+    "authors": [
+      "Clarissa Grundmann",
+      "Viktoria Anna Arndt",
+      "Claudia Ebrahimi",
+      "Milena Philomena Maria Musial",
+      "Erik Lukas Bode",
+      "Florian Schlagenhauf",
+      "Tanja Endra\u00df"
+    ],
+    "year": 2025,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-025-01300-5",
+    "citation_count": 4,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4390341711",
+    "title": "Arbitration between model-free and model-based control is not affected by transient changes in tonic serotonin levels",
+    "authors": [
+      "Maximilian Gilger",
+      "Lydia Hellrung",
+      "Philipp T. Neukam",
+      "Nils B. Kroemer",
+      "Stephan Nebe",
+      "Shakoor Pooseh",
+      "Yacila I. Deza-Lougovski",
+      "Michael N. Smolka"
+    ],
+    "year": 2023,
+    "journal": "Journal of Psychopharmacology",
+    "doi_or_url": "https://doi.org/10.1177/02698811231216325",
+    "citation_count": 4,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4396543139",
+    "title": "Effects of sleep deprivation on food-related Pavlovian-instrumental transfer: a randomized crossover experiment",
+    "authors": [
+      "Wai Sze Chan"
+    ],
+    "year": 2024,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/s41598-024-60223-2",
+    "citation_count": 4,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4408009137",
+    "title": "Exploring Habits in Anorexia Nervosa: Promise, Pitfalls, and Progress",
+    "authors": [
+      "Karin Foerde"
+    ],
+    "year": 2025,
+    "journal": "Current Psychiatry Reports",
+    "doi_or_url": "https://doi.org/10.1007/s11920-025-01588-7",
+    "citation_count": 3,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4396580542",
+    "title": "Testing biased competition between attention shifts: The new multiple cue paradigm.",
+    "authors": [
+      "Franziska Oren",
+      "S\u00f8ren Kyllingsb\u00e6k",
+      "Dawa Dupont",
+      "Thor Gr\u00fcnbaum"
+    ],
+    "year": 2024,
+    "journal": "Journal of Experimental Psychology Human Perception & Performance",
+    "doi_or_url": "https://doi.org/10.1037/xhp0001194",
+    "citation_count": 3,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4405095827",
+    "title": "Compulsion is associated with impaired goal-directed and habitual learning and responding in obsessive-compulsive disorder",
+    "authors": [
+      "Quanhao Yu",
+      "Feng Gao",
+      "Chuting Li",
+      "Jie Xia",
+      "Yanyuan Cao",
+      "Xiang Wang",
+      "Chuman Xiao",
+      "Jingjie Lu",
+      "Qian Liu",
+      "Jie Fan",
+      "Xiongzhao Zhu"
+    ],
+    "year": 2024,
+    "journal": "International Journal of Clinical and Health Psychology",
+    "doi_or_url": "https://doi.org/10.1016/j.ijchp.2024.100531",
+    "citation_count": 3,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2006783218",
+    "title": "Behavioral duality in an integrated agent",
+    "authors": [
+      "Iv\u00e1n Mart\u00ednez-Valbuena",
+      "Javier Bern\u00e1cer"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2014.00614",
+    "citation_count": 3,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4414055628",
+    "title": "No evidence for increased habitual or decreased goal-directed action control after acute stress",
+    "authors": [
+      "Katharina Zwosta",
+      "Tatjana Karcz",
+      "Marcus M\u00f6schl",
+      "Moritz Walser",
+      "Thomas Goschke",
+      "Hannes Ruge",
+      "Uta Wolfensteller"
+    ],
+    "year": 2025,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0327807",
+    "citation_count": 2,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4410757996",
+    "title": "Left Ventral Caudate Functional Connectivity Mediates the Relationship Between Habitual Responding and Alcohol Use",
+    "authors": [
+      "Lindsey Fisher-Fox",
+      "Mario D\u017eemid\u017ei\u0107",
+      "McKenzie R. Cox",
+      "David E. Haines",
+      "J. Taylor Hays",
+      "Mayande K. Mlungwana",
+      "Zachary T. Whitt",
+      "Andrea Avena\u2010Koenigsberger",
+      "Ann Kosobud",
+      "David A. Kareken",
+      "Sean O\u2019Connor",
+      "Martin H. Plawecki"
+    ],
+    "year": 2025,
+    "journal": "European Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1111/ejn.70150",
+    "citation_count": 2,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W7131720331",
+    "title": "Does the Habit Theory of Addictions Extend to Disordered Gambling?",
+    "authors": [
+      "Tim van Timmeren",
+      "Luke Clark"
+    ],
+    "year": 2026,
+    "journal": "Current Addiction Reports",
+    "doi_or_url": "https://doi.org/10.1007/s40429-026-00715-5",
+    "citation_count": 2,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4411258314",
+    "title": "Cognitive computational model reveals repetition bias in a sequential decision-making task",
+    "authors": [
+      "Eric Legler",
+      "Dar\u00edo Cuevas Rivera",
+      "Sarah Schw\u00f6bel",
+      "Ben Wagner",
+      "Stefan J. Kiebel"
+    ],
+    "year": 2025,
+    "journal": "Communications Psychology",
+    "doi_or_url": "https://doi.org/10.1038/s44271-025-00271-0",
+    "citation_count": 2,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4410406661",
+    "title": "Increasingly dependent on habit? A study on the electrophysiological mechanisms of goal\u2013directed and habitual control in internet gaming disorder",
+    "authors": [
+      "Xuemei Gao",
+      "Jiangmiao Lu",
+      "Yating Huang",
+      "Ling Wang"
+    ],
+    "year": 2025,
+    "journal": "Journal of Behavioral Addictions",
+    "doi_or_url": "https://doi.org/10.1556/2006.2024.00084",
+    "citation_count": 1,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W56836357",
+    "title": "The passions and self -esteem in Mary Astell's early feminist prose",
+    "authors": [
+      "Kathleen A. Ahearn"
+    ],
+    "year": 2009,
+    "journal": "Digital Commons - DU (University of Denver)",
+    "doi_or_url": "https://openalex.org/W56836357",
+    "citation_count": 1,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2406915441",
+    "title": "A Phenomenological Study of Middle School Teachers\u2019 Implementation of Formative Assessment Practices in A Semi-Rural Northwest Georgia District",
+    "authors": [
+      "David Wallace Thacker"
+    ],
+    "year": 2016,
+    "journal": "Digital Commons (Liberty University)",
+    "doi_or_url": "https://openalex.org/W2406915441",
+    "citation_count": 1,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3080929510",
+    "title": "Mechanisms and strategies for cultivating behavioral habits within the field of public policy",
+    "authors": [
+      "Liting Du",
+      "Dongjin Li"
+    ],
+    "year": 2020,
+    "journal": "Advances in Psychological Science",
+    "doi_or_url": "https://doi.org/10.3724/sp.j.1042.2020.01209",
+    "citation_count": 1,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4416656129",
+    "title": "Referee report. For: Tourette syndrome research highlights 2015 [version 1; referees: 1 approved]",
+    "authors": [
+      "Andreas Hartmann"
+    ],
+    "year": 2016,
+    "journal": "Faculty of 1000 Research Ltd",
+    "doi_or_url": "https://doi.org/10.5256/f1000research.9438.r14667",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4206162005",
+    "title": "Stronger Prejudices Are Associated With Decreased Model-Based Control",
+    "authors": [
+      "Miriam Sebold",
+      "Hao Chen",
+      "Aleyna \u00d6nal",
+      "S\u00f6ren Kuitunen\u2010Paul",
+      "Negin Mojtahedzadeh",
+      "Maria Garbusow",
+      "Stephan Nebe",
+      "Hans\u2010Ulrich W\u00efttchen",
+      "Quentin J. M. Huys",
+      "Florian Schlagenhauf",
+      "Michael A. Rapp",
+      "Michael N. Smolka"
+    ],
+    "year": 2022,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2021.767022",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2968421945",
+    "title": "The Role Of The Prelimbic, Infralimbic, And Cerebellar Cortices In Operant Behavior",
+    "authors": [
+      "Megan L. Shipman"
+    ],
+    "year": 2019,
+    "journal": "ScholarWorks -A service of University of Vermont Libraries (University of Vermont)",
+    "doi_or_url": "https://openalex.org/W2968421945",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4401919989",
+    "title": "Habit Learning in OCD: Preliminary Data from a Spanish Sample",
+    "authors": [
+      "M. Prime Tous",
+      "C. Lopez Sol\u00e0",
+      "L. Hermida",
+      "Miquel \u00c0. Fullana"
+    ],
+    "year": 2024,
+    "journal": "European Psychiatry",
+    "doi_or_url": "https://doi.org/10.1192/j.eurpsy.2024.734",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4416656132",
+    "title": "Referee report. For: Tourette syndrome research highlights 2015 [version 1; referees: 3 approved]",
+    "authors": [
+      "Douglas W. Woods"
+    ],
+    "year": 2016,
+    "journal": "Faculty of 1000 Research Ltd",
+    "doi_or_url": "https://doi.org/10.5256/f1000research.9438.r14669",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4320483938",
+    "title": "Action slips in food choices: A measure of habits and goal-directed control",
+    "authors": [
+      "Katie Wood",
+      "Tina Seabrooke",
+      "Chris J. Mitchell"
+    ],
+    "year": 2023,
+    "journal": "Learning & Behavior",
+    "doi_or_url": "https://doi.org/10.3758/s13420-023-00573-5",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4401919342",
+    "title": "Acute obsessive symptoms: case report of a PANDAS-like syndrome in an adult patient.",
+    "authors": [
+      "\u00c1. de Vicente Blanco",
+      "B. Orgaz \u00c1lvarez",
+      "P. Ib\u00e1\u00f1ez Mendoza",
+      "M. Velasco Santos"
+    ],
+    "year": 2024,
+    "journal": "European Psychiatry",
+    "doi_or_url": "https://doi.org/10.1192/j.eurpsy.2024.735",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2767750005",
+    "title": "Don\u2019t Hassle Me, I\u2019m Local: The Integration of Latin American Settlers in the Delmarva Peninsula",
+    "authors": [
+      "Alison Smith Gaffney"
+    ],
+    "year": 2017,
+    "journal": "eScholarship (California Digital Library)",
+    "doi_or_url": "https://openalex.org/W2767750005",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4404483548",
+    "title": "Computational and Neural Evidence for Altered Fast and Slow Learning from Losses in Problem Gambling",
+    "authors": [
+      "Kiyohito Iigaya",
+      "Tobias Larsen",
+      "Timothy Fong",
+      "John P. O\u2019Doherty"
+    ],
+    "year": 2024,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.0080-24.2024",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4414790321",
+    "title": "Exploring the link between anticipatory outcome encoding in the brain and goal-directed behavior during outcome devaluation",
+    "authors": [
+      "Jasmin Stein",
+      "Hannes Ruge",
+      "Uta Wolfensteller",
+      "Thomas Goschke",
+      "Katharina Zwosta"
+    ],
+    "year": 2025,
+    "journal": "Imaging Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/imag.a.956",
+    "citation_count": 0,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

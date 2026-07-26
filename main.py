@@ -1,0 +1,265 @@
+from __future__ import annotations
+
+from contextlib import nullcontext
+from functools import partial
+from pathlib import Path
+
+import pandas as pd
+from psychopy import core
+from psyflow import (
+    BlockUnit,
+    StimBank,
+    StimUnit,
+    SubInfo,
+    TaskSettings,
+    context_from_config,
+    initialize_exp,
+    initialize_triggers,
+    load_config,
+    parse_task_run_options,
+    runtime_context,
+)
+
+from src import (
+    build_mapping,
+    devaluation_sets,
+    make_outcome_test_plans,
+    make_rapid_plans,
+    make_training_plans,
+    run_trial,
+    summarize,
+)
+
+MODES = ("human", "qa", "sim")
+DEFAULT_CONFIG_BY_MODE = {
+    "human": "config/config.yaml",
+    "qa": "config/config_qa.yaml",
+    "sim": "config/config_scripted_sim.yaml",
+}
+
+
+def _run_block(name, index, plans, settings, win, kb, bank, triggers, state, sink):
+    (
+        BlockUnit(
+            block_id=name,
+            block_idx=index,
+            settings=settings,
+            window=win,
+            keyboard=kb,
+        )
+        .add_condition(plans)
+        .on_start(lambda _: triggers.send(settings.triggers.get("block_start")))
+        .on_end(lambda _: triggers.send(settings.triggers.get("block_end")))
+        .run_trial(
+            partial(
+                run_trial,
+                stim_bank=bank,
+                state=state,
+                trigger_runtime=triggers,
+                block_id=name,
+                block_idx=index,
+            )
+        )
+        .to_dict(sink)
+    )
+
+
+def _show_overview(*, phase, devalued, mapping, settings, win, kb, bank, triggers):
+    positions = [list(position) for position in settings.overview_positions]
+    stimuli = [bank.get(f"{phase}_overview_heading")]
+    for pair, position in zip(mapping, positions):
+        identity = pair.outcome_id if phase == "slips" else pair.stimulus_id
+        asset = pair.outcome_asset if phase == "slips" else pair.stimulus_asset
+        stimuli.extend(
+            [
+                bank.rebuild("overview_card", pos=position),
+                bank.rebuild("overview_fruit_icon", image=asset, pos=position),
+            ]
+        )
+        if identity in devalued:
+            stimuli.append(bank.rebuild("overview_devalue_mark", pos=position))
+    StimUnit("devaluation_overview", win, kb, runtime=triggers).add_stim(stimuli).show(
+        duration=float(settings.devaluation_overview_duration),
+        onset_trigger=settings.triggers.get("devaluation_overview"),
+    )
+
+
+def _subject_number(subject, fallback):
+    digits = "".join(character for character in str(subject.get("subject_id", "")) if character.isdigit())
+    return int(digits) if digits else int(fallback)
+
+
+def run(options):
+    root = Path(__file__).resolve().parent
+    config = load_config(str(options.config_path))
+    output_dir, scope, context = None, nullcontext(), None
+    if options.mode in ("qa", "sim"):
+        context = context_from_config(task_dir=root, config=config, mode=options.mode)
+        output_dir, scope = context.output_dir, runtime_context(context)
+
+    with scope:
+        if options.mode == "qa":
+            subject = {"subject_id": "qa"}
+        elif options.mode == "sim":
+            subject = {"subject_id": str(context.session.participant_id or "sim")}
+        else:
+            subject = SubInfo(config["subform_config"]).collect()
+
+        settings = TaskSettings.from_dict(config["task_config"])
+        settings.add_subinfo(subject)
+        if output_dir is not None:
+            settings.save_path = str(output_dir)
+        if options.mode == "qa" and output_dir is not None:
+            output_dir.mkdir(parents=True, exist_ok=True)
+            settings.res_file = str(output_dir / "qa_trace.csv")
+            settings.log_file = str(output_dir / "qa_psychopy.log")
+            settings.json_file = str(output_dir / "qa_settings.json")
+
+        settings.triggers = config["trigger_config"]
+        triggers = (
+            initialize_triggers(mock=True)
+            if options.mode in ("qa", "sim")
+            else initialize_triggers(config)
+        )
+        win, kb = initialize_exp(settings)
+        bank = StimBank(win, config["stim_config"]).preload_all()
+        settings.save_to_json()
+        triggers.send(settings.triggers.get("experiment_start"))
+
+        StimUnit("instruction", win, kb, runtime=triggers).add_stim(
+            bank.get("instruction")
+        ).wait_and_continue()
+
+        seed = int(settings.random_seed)
+        mapping = build_mapping(
+            subject.get("subject_id"),
+            seed=seed,
+            left_key=str(settings.left_key),
+            right_key=str(settings.right_key),
+        )
+        state = {"points": 0}
+        rows = []
+
+        for block_index in range(int(settings.training_blocks)):
+            _run_block(
+                f"training_{block_index + 1}",
+                block_index,
+                make_training_plans(
+                    mapping,
+                    block_index=block_index,
+                    repetitions=int(settings.training_repetitions_per_stimulus),
+                    seed=seed,
+                ),
+                settings,
+                win,
+                kb,
+                bank,
+                triggers,
+                state,
+                rows,
+            )
+            if block_index < int(settings.training_blocks) - 1:
+                StimUnit("training_break", win, kb, runtime=triggers).add_stim(
+                    bank.get_and_format(
+                        "training_break",
+                        completed=block_index + 1,
+                        total=int(settings.training_blocks),
+                        total_points=int(state["points"]),
+                    )
+                ).wait_and_continue()
+
+        StimUnit("outcome_instruction", win, kb, runtime=triggers).add_stim(
+            bank.get("outcome_instruction")
+        ).wait_and_continue()
+        _run_block(
+            "outcome_devaluation",
+            0,
+            make_outcome_test_plans(
+                mapping,
+                cycles=int(settings.outcome_test_cycles),
+                seed=seed,
+                left_key=str(settings.left_key),
+                right_key=str(settings.right_key),
+            ),
+            settings,
+            win,
+            kb,
+            bank,
+            triggers,
+            state,
+            rows,
+        )
+
+        test_order = (
+            ("slips", "baseline")
+            if _subject_number(subject, seed) % 2 == 0
+            else ("baseline", "slips")
+        )
+        for phase in test_order:
+            StimUnit(f"{phase}_instruction", win, kb, runtime=triggers).add_stim(
+                bank.get(f"{phase}_instruction")
+            ).wait_and_continue()
+            identities = [
+                pair.outcome_id if phase == "slips" else pair.stimulus_id
+                for pair in mapping
+            ]
+            sets = devaluation_sets(identities, int(settings.rapid_blocks))
+            for block_index, devalued in enumerate(sets):
+                _show_overview(
+                    phase=phase,
+                    devalued=devalued,
+                    mapping=mapping,
+                    settings=settings,
+                    win=win,
+                    kb=kb,
+                    bank=bank,
+                    triggers=triggers,
+                )
+                _run_block(
+                    f"{phase}_{block_index + 1}",
+                    block_index,
+                    make_rapid_plans(
+                        mapping,
+                        phase=phase,
+                        block_index=block_index,
+                        repetitions=int(settings.rapid_repetitions_per_stimulus),
+                        devalued=devalued,
+                        seed=seed,
+                    ),
+                    settings,
+                    win,
+                    kb,
+                    bank,
+                    triggers,
+                    state,
+                    rows,
+                )
+
+        metrics = summarize(rows)
+        StimUnit("good_bye", win, kb, runtime=triggers).add_stim(
+            bank.get_and_format(
+                "good_bye",
+                total_points=int(metrics["total_points"]),
+                training_accuracy=f"{metrics['training_accuracy']:.1%}",
+                outcome_accuracy=f"{metrics['outcome_accuracy']:.1%}",
+            )
+        ).wait_and_continue(terminate=True)
+        triggers.send(settings.triggers.get("experiment_end"))
+        pd.DataFrame(rows).to_csv(settings.res_file, index=False)
+        triggers.close()
+        core.quit()
+
+
+def main():
+    run(
+        parse_task_run_options(
+            task_root=Path(__file__).resolve().parent,
+            description="Run the Slips-of-Action / Outcome Devaluation Task",
+            default_config_by_mode=DEFAULT_CONFIG_BY_MODE,
+            modes=MODES,
+        )
+    )
+
+
+if __name__ == "__main__":
+    main()

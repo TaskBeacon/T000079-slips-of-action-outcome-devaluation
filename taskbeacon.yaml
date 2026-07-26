@@ -1,0 +1,16 @@
+id: T000079
+slug: slips-of-action-outcome-devaluation
+title: Slips-of-Action / Outcome Devaluation Task
+acquisition: behavior
+variant: standard-fruit-box-with-baseline-control
+cognitive_domain: [habit-learning, goal-directed-control, outcome-devaluation, action-control]
+maturity: draft
+version: {release_tag: v0.1.0}
+contracts: {taps: v0.2.0}
+runtime: {profile: psyflow}
+evidence:
+  - https://doi.org/10.1176/appi.ajp.2011.10071062
+  - https://doi.org/10.1523/JNEUROSCI.1088-12.2012
+  - https://doi.org/10.1037/xge0000402
+  - https://doi.org/10.1007/s00213-011-2563-2
+maintainer: [TaskBeacon]

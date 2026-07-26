@@ -1,0 +1,37 @@
+subinfo_fields: [{name: subject_id, type: int, constraints: {min: 101, max: 999, digits: 3}}]
+subinfo_mapping: {subject_id: 被试编号}
+window: {size: [1280, 800], units: deg, screen: 0, bg_color: "#f8fafc", fullscreen: false, monitor_width_cm: 35.5, monitor_distance_cm: 57}
+task: {task_name: Slips-of-Action and Outcome Devaluation Task, save_path: ./outputs/sim, language: Chinese, voice_name: zh-CN-YunyangNeural, total_blocks: 2, total_trials: 24, trial_per_block: 12, conditions: [training, outcome_devaluation, slips_valued, slips_devalued, baseline_valued, baseline_devalued], key_list: [f, j, space], left_key: f, right_key: j, seed_mode: same_within_sub, random_seed: 79079, training_blocks: 1, training_repetitions_per_stimulus: 1, outcome_test_cycles: 1, rapid_blocks: 1, rapid_repetitions_per_stimulus: 1, overview_positions: [[-6, 1.7], [0, 1.7], [6, 1.7], [-6, -2.3], [0, -2.3], [6, -2.3]], delta: 0.0}
+timing: {training_response_window: 0.8, training_feedback_duration: 0.2, training_iti: 0.1, outcome_response_window: 0.8, outcome_iti: 0.1, devaluation_overview_duration: 0.5, rapid_response_window: 0.8, rapid_iti: 0.1}
+stimuli:
+  instruction: {type: text, font: SimHei, text: "学习水果箱的正确 F/J 按键与箱内水果。\n按空格键开始。", color: "#172033"}
+  training_break: {type: text, font: SimHei, text: "学习区段 {completed}/{total}，积分 {total_points}。按空格键继续。", color: "#172033"}
+  outcome_instruction: {type: text, font: SimHei, text: "选择未被红色 X 标记水果对应的按键。按空格键开始。", color: "#172033"}
+  slips_instruction: {type: text, font: SimHei, text: "箱内结果有价值时按键，贬值时不按键。按空格键开始。", color: "#172033"}
+  baseline_instruction: {type: text, font: SimHei, text: "箱外刺激未标记时按键，标记时不按键。按空格键开始。", color: "#172033"}
+  slips_overview_heading: {type: text, font: SimHei, text: "会扣分的箱内水果", color: "#172033", height: 0.62, pos: [0, 5.1]}
+  baseline_overview_heading: {type: text, font: SimHei, text: "不要回应的箱外水果", color: "#172033", height: 0.62, pos: [0, 5.1]}
+  closed_box: {type: rect, width: 6.5, height: 5.2, fillColor: "#d7dde5", lineColor: "#475569", lineWidth: 4, pos: [0, 0]}
+  box_handle: {type: circle, radius: 0.16, fillColor: "#475569", lineColor: "#475569", pos: [0, -1.75]}
+  fruit_icon: {type: image, image: assets/fruits/apple.png, size: [3.0, 3.0], units: deg, pos: [0, 0.25]}
+  point_total: {type: text, font: SimHei, text: "当前积分：{total_points}", color: "#172033", height: 0.58, pos: [0, 4.4]}
+  open_box: {type: rect, width: 6.5, height: 4.5, fillColor: "#fff7e6", lineColor: "#475569", lineWidth: 4, pos: [0, -0.3]}
+  open_lid: {type: rect, width: 6.3, height: 0.42, fillColor: "#cbd5e1", lineColor: "#475569", lineWidth: 3, pos: [0, 2.25]}
+  empty_box: {type: text, font: SimHei, text: "空箱", color: "#64748b", height: 0.76, pos: [0, 0.25]}
+  points_feedback: {type: text, font: SimHei, text: "本次 +{points_earned} 分    总分 {total_points}", color: "#172033", height: 0.62, pos: [0, -3.5]}
+  choice_open_box: {type: rect, width: 6.2, height: 4.3, fillColor: "#fff7e6", lineColor: "#475569", lineWidth: 4, pos: [-5, 0]}
+  choice_open_lid: {type: rect, width: 6.0, height: 0.4, fillColor: "#cbd5e1", lineColor: "#475569", lineWidth: 3, pos: [-5, 2.1]}
+  choice_fruit_icon: {type: image, image: assets/fruits/pear.png, size: [2.8, 2.8], units: deg, pos: [-5, 0.3]}
+  left_choice_label: {type: text, font: SimHei, text: "F：左侧反应", color: "#334155", height: 0.48, pos: [-5, -3.35]}
+  right_choice_label: {type: text, font: SimHei, text: "J：右侧反应", color: "#334155", height: 0.48, pos: [5, -3.35]}
+  devalue_mark: {type: text, font: Arial, text: X, color: "#dc2626", height: 3.4, bold: true, pos: [-5, 0.3]}
+  overview_card: {type: rect, width: 4.2, height: 3.3, fillColor: "#ffffff", lineColor: "#94a3b8", lineWidth: 2, pos: [-6, 1.7]}
+  overview_fruit_icon: {type: image, image: assets/fruits/pear.png, size: [2.4, 2.4], units: deg, pos: [-6, 1.7]}
+  overview_devalue_mark: {type: text, font: Arial, text: X, color: "#dc2626", height: 2.8, bold: true, pos: [-6, 1.7]}
+  fixation: {type: text, font: Arial, text: "+", color: "#64748b", height: 0.54, pos: [0, 0]}
+  good_bye: {type: text, font: SimHei, text: "任务完成。总积分 {total_points}，学习正确率 {training_accuracy}，结果测试正确率 {outcome_accuracy}。按空格键退出。", color: "#172033"}
+triggers:
+  map: {experiment_start: 1, block_start: 10, training_choice: 20, training_left: 21, training_right: 22, training_timeout: 23, training_feedback_correct: 30, training_feedback_incorrect: 31, training_feedback_timeout: 32, outcome_choice: 40, outcome_left: 41, outcome_right: 42, outcome_timeout: 43, devaluation_overview: 50, slips_valued: 60, slips_devalued: 61, baseline_valued: 62, baseline_devalued: 63, rapid_left: 64, rapid_right: 65, rapid_withhold: 66, trial_iti: 70, block_end: 90, experiment_end: 99}
+  driver: {type: serial_url, url: "loop://"}
+  policy: {strict: false}
+sim: {output_dir: outputs/sim, seed: 79079, participant_id: sim001, session_id: sub-sim001_task-slips-of-action_seed79079, log_path: outputs/sim/sub-sim001_task-slips-of-action_seed79079_sim_events.jsonl, policy: warn, default_rt_s: 0.05, clamp_rt: true, enable_scaling: true, timing_scale: 0.1, min_frames: 1, responder: {type: scripted, kwargs: {key: f, rt_s: 0.05}}}
