@@ -32,6 +32,6 @@ stimuli:
   good_bye: {type: text, font: SimHei, text: "任务完成。总积分 {total_points}，学习正确率 {training_accuracy}，结果测试正确率 {outcome_accuracy}。按空格键退出。", color: "#172033"}
 triggers:
   map: {experiment_start: 1, block_start: 10, training_choice: 20, training_left: 21, training_right: 22, training_timeout: 23, training_feedback_correct: 30, training_feedback_incorrect: 31, training_feedback_timeout: 32, outcome_choice: 40, outcome_left: 41, outcome_right: 42, outcome_timeout: 43, devaluation_overview: 50, slips_valued: 60, slips_devalued: 61, baseline_valued: 62, baseline_devalued: 63, rapid_left: 64, rapid_right: 65, rapid_withhold: 66, trial_iti: 70, block_end: 90, experiment_end: 99}
-  driver: {type: serial_url, url: "loop://"}
+  driver: {type: mock, print_codes: true}
   policy: {strict: false}
 sim: {output_dir: outputs/sim_sampler, seed: 79179, participant_id: sim002, session_id: sub-sim002_task-slips-of-action_seed79179, log_path: outputs/sim_sampler/sub-sim002_task-slips-of-action_seed79179_sim_events.jsonl, policy: warn, default_rt_s: 0.05, clamp_rt: true, enable_scaling: true, timing_scale: 0.1, min_frames: 1, responder: {type: responders.task_sampler:TaskSamplerResponder, kwargs: {learning_accuracy: 0.92, valued_response_rate: 0.90, devalued_withhold_rate: 0.86, base_rt_s: 0.18}}}
