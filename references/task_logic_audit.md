@@ -19,7 +19,7 @@ This audit was derived directly from the selected papers before task code was wr
 - Slips-of-action test: 6 blocks × 24 trials; each stimulus appears four times per block. Two of six outcomes are crossed out for 10 s before each block; every outcome is devalued in two blocks.
 - Baseline stimulus-devaluation control: 6 blocks × 24 trials, structurally matched to slips-of-action, but the discriminative stimuli rather than outcomes are crossed out.
 - Test order: slips and baseline are counterbalanced by participant ID parity.
-- Randomization/counterbalancing: deterministic participant mapping assigns six stimulus fruits to six distinct outcome fruits, balances three left and three right correct responses, rotates identities by participant counterbalance group, and shuffles trials from documented seeds. Immediate repeats are avoided in rapid test blocks where possible.
+- Randomization/counterbalancing: deterministic participant mapping assigns six stimulus fruits to six distinct outcome fruits, balances three left and three right correct responses, rotates identities by participant counterbalance group, and shuffles trials from documented seeds. Training and rapid blocks reject adjacent repeats within each block.
 - Condition weight policy: not applicable. The required exact per-fruit repetitions and rotating devaluation sets are preplanned rather than sampled from independent label weights.
 - Condition generation method: custom preplanned generator in `src/utils.py`. Simple condition labels cannot express the mandatory six-item mapping, balanced left/right responses, exact repetitions, participant counterbalancing, and block-level devaluation schedule.
 - Generated condition shape: an immutable `TrialPlan` containing phase, block/trial index, stimulus/outcome IDs and assets, correct key, value state, devalued identity, and an auditable condition ID.
@@ -89,8 +89,8 @@ This audit was derived directly from the selected papers before task code was wr
 
 - Training choice: one 6.5×5.2 deg gray box centered at `[0, 0]`; 3.0×3.0 deg fruit icon centered on the box door; point total at `[0, 4.4]`.
 - Training feedback: open-box base centered at `[0, 0]`, 3.0×3.0 deg outcome fruit centered slightly above box base, points message at `[0, -3.6]`.
-- Outcome choice: open boxes centered at `[-5, 0]` and `[5, 0]`; outcome icons centered over each; red X overlays are 2.8 deg and never share the response labels; response-side labels appear below at y = -3.4.
-- Devaluation overview: six cards in a 3×2 grid at x = `[-6, 0, 6]`, y = `[1.8, -2.2]`; each fruit is 2.4×2.4 deg and crossed items receive a centered red X. Heading remains at `[0, 5.0]`.
+- Outcome choice: open boxes centered at `[-5, 0]` and `[5, 0]`; outcome icons centered over each; a red X marks the devalued fruit. Left/right positions reverse across cycles, with no side prompts.
+- Devaluation overview: six cards in a 3×2 grid at x = `[-6, 0, 6]`, y = `[1.7, -2.3]`; each fruit is 2.4×2.4 deg and crossed items receive a centered red X. Heading remains at `[0, 5.1]`.
 - Rapid test: one centered box and fruit icon, with no redundant key reminder to avoid clutter and response priming.
 - Readability/overlap checks: all multi-item positions are explicit; QA screenshots and `task_flow.png` must show distinct boxes, icons, labels, and X marks at 1280×800 without overlap.
 - Rationale: faithfully mirrors the fruit-on-closed-box versus fruit-inside-open-box distinction in the cited figures while remaining legible across local and web variants.
@@ -127,3 +127,8 @@ This audit was derived directly from the selected papers before task code was wr
   - Why inference was required: the primary 2011 protocol focused on slips; later work formalized baseline as a matched control.
   - Citation-supported rationale: `W2086685463` documents the slips-versus-baseline comparison.
 
+
+
+### Implementation audit · 2026-12-13
+
+Each outcome pair appears in both spatial arrangements over the two cycles. The correct key depends on the learned association. The six-card overview is independently shuffled by phase and block, and each devalued pair contains one outcome or stimulus per trained key. All 372 trial rows retain their condition ID. For rapid trials `wrong_key` counts as a response when computing devaluation sensitivity. `omission` means no key was pressed on a valued trial. The last trial row also stores the aggregate `slips_dsi` and `baseline_dsi` as proportions, and `total_points` records training rewards only. Display counterbalancing, independent overview order and left/right balancing within devalued pairs are inferred controls to prevent positional shortcuts.

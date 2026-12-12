@@ -18,8 +18,11 @@ from psyflow import (
     load_config,
     parse_task_run_options,
     runtime_context,
+    set_trial_context,
+    reset_trial_counter,
 )
 
+from src.utils import overview_order
 from src import (
     build_mapping,
     devaluation_sets,
@@ -64,10 +67,11 @@ def _run_block(name, index, plans, settings, win, kb, bank, triggers, state, sin
     )
 
 
-def _show_overview(*, phase, devalued, mapping, settings, win, kb, bank, triggers):
+def _show_overview(*, block_index, phase, devalued, mapping, settings, win, kb, bank, triggers):
     positions = [list(position) for position in settings.overview_positions]
     stimuli = [bank.get(f"{phase}_overview_heading")]
-    for pair, position in zip(mapping, positions):
+    order = overview_order(mapping, phase, block_index, int(settings.random_seed))
+    for pair, position in zip(order, positions):
         identity = pair.outcome_id if phase == "slips" else pair.stimulus_id
         asset = pair.outcome_asset if phase == "slips" else pair.stimulus_asset
         stimuli.extend(
@@ -78,7 +82,16 @@ def _show_overview(*, phase, devalued, mapping, settings, win, kb, bank, trigger
         )
         if identity in devalued:
             stimuli.append(bank.rebuild("overview_devalue_mark", pos=position))
-    StimUnit("devaluation_overview", win, kb, runtime=triggers).add_stim(stimuli).show(
+    unit = StimUnit("devaluation_overview", win, kb, runtime=triggers).add_stim(stimuli)
+    set_trial_context(
+        unit, trial_id=f"{phase}_overview_{block_index + 1}", phase="devaluation_overview",
+        deadline_s=float(settings.devaluation_overview_duration), valid_keys=[],
+        block_id=f"{phase}_{block_index + 1}", condition_id=f"{phase}_overview",
+        task_factors={"stage": "devaluation_overview", "rapid_phase": phase,
+                      "devalued_id": "|".join(devalued)},
+        stim_id=f"{phase}_overview",
+    )
+    unit.show(
         duration=float(settings.devaluation_overview_duration),
         onset_trigger=settings.triggers.get("devaluation_overview"),
     )
@@ -106,14 +119,15 @@ def run(options):
             subject = SubInfo(config["subform_config"]).collect()
 
         settings = TaskSettings.from_dict(config["task_config"])
-        settings.add_subinfo(subject)
+        settings.run_mode = options.mode
         if output_dir is not None:
             settings.save_path = str(output_dir)
-        if options.mode == "qa" and output_dir is not None:
+        settings.add_subinfo(subject)
+        if output_dir is not None:
             output_dir.mkdir(parents=True, exist_ok=True)
-            settings.res_file = str(output_dir / "qa_trace.csv")
-            settings.log_file = str(output_dir / "qa_psychopy.log")
-            settings.json_file = str(output_dir / "qa_settings.json")
+            settings.res_file = str(output_dir / f"{options.mode}_trace.csv")
+            settings.log_file = str(output_dir / f"{options.mode}_psychopy.log")
+            settings.json_file = str(output_dir / f"{options.mode}_settings.json")
 
         settings.triggers = config["trigger_config"]
         triggers = (
@@ -126,10 +140,17 @@ def run(options):
         settings.save_to_json()
         triggers.send(settings.triggers.get("experiment_start"))
 
-        StimUnit("instruction", win, kb, runtime=triggers).add_stim(
-            bank.get("instruction")
-        ).wait_and_continue()
+        reset_trial_counter()
+        def page(name, **fields):
+            unit = StimUnit(name, win, kb, runtime=triggers)
+            unit.add_stim(bank.get_and_format(name, **fields) if fields else bank.get(name))
+            set_trial_context(
+                unit, trial_id=name, phase=name, valid_keys=["space"], deadline_s=None,
+                block_id=name, condition_id=name, task_factors={"stage": name}, stim_id=name,
+            )
+            unit.wait_and_continue(terminate=name == "good_bye")
 
+        page("instruction")
         seed = int(settings.random_seed)
         mapping = build_mapping(
             subject.get("subject_id"),
@@ -159,18 +180,12 @@ def run(options):
                 rows,
             )
             if block_index < int(settings.training_blocks) - 1:
-                StimUnit("training_break", win, kb, runtime=triggers).add_stim(
-                    bank.get_and_format(
-                        "training_break",
-                        completed=block_index + 1,
-                        total=int(settings.training_blocks),
-                        total_points=int(state["points"]),
-                    )
-                ).wait_and_continue()
+                page(
+                    "training_break", completed=block_index + 1,
+                    total=int(settings.training_blocks), total_points=int(state["points"]),
+                )
 
-        StimUnit("outcome_instruction", win, kb, runtime=triggers).add_stim(
-            bank.get("outcome_instruction")
-        ).wait_and_continue()
+        page("outcome_instruction")
         _run_block(
             "outcome_devaluation",
             0,
@@ -196,9 +211,7 @@ def run(options):
             else ("baseline", "slips")
         )
         for phase in test_order:
-            StimUnit(f"{phase}_instruction", win, kb, runtime=triggers).add_stim(
-                bank.get(f"{phase}_instruction")
-            ).wait_and_continue()
+            page(f"{phase}_instruction")
             identities = [
                 pair.outcome_id if phase == "slips" else pair.stimulus_id
                 for pair in mapping
@@ -206,6 +219,7 @@ def run(options):
             sets = devaluation_sets(identities, int(settings.rapid_blocks))
             for block_index, devalued in enumerate(sets):
                 _show_overview(
+                    block_index=block_index,
                     phase=phase,
                     devalued=devalued,
                     mapping=mapping,
@@ -236,14 +250,13 @@ def run(options):
                 )
 
         metrics = summarize(rows)
-        StimUnit("good_bye", win, kb, runtime=triggers).add_stim(
-            bank.get_and_format(
-                "good_bye",
-                total_points=int(metrics["total_points"]),
-                training_accuracy=f"{metrics['training_accuracy']:.1%}",
-                outcome_accuracy=f"{metrics['outcome_accuracy']:.1%}",
-            )
-        ).wait_and_continue(terminate=True)
+        rows[-1].update(metrics)
+        page(
+            "good_bye",
+            total_points=int(metrics["total_points"]),
+            training_accuracy=f"{metrics['training_accuracy']:.1%}",
+            outcome_accuracy=f"{metrics['outcome_accuracy']:.1%}",
+        )
         triggers.send(settings.triggers.get("experiment_end"))
         pd.DataFrame(rows).to_csv(settings.res_file, index=False)
         triggers.close()

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Unreleased · 2026-12-13
+
+- Fixed research configuration startup, balanced outcome display sides independently of trained actions, removed side prompts, randomized overview locations, and separated wrong-key responses from omissions.
+- Added regression tests and standardized QA and simulation trace files.
+
 ## [0.1.0] - 2026-07-27
 
 ### Added

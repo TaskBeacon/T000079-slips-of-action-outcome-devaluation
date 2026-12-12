@@ -7,7 +7,7 @@
 | URL / Repository | https://github.com/TaskBeacon/T000079-slips-of-action-outcome-devaluation |
 | Short Description | Fruit-box instrumental learning, instructed outcome devaluation, slips-of-action, and stimulus-devaluation baseline control |
 | Created By | TaskBeacon |
-| Date Updated | 2026-07-27 |
+| Date Updated | 2026-12-13 |
 | PsyFlow Version | local TaskBeacon checkout |
 | PsychoPy Version | environment-managed |
 | Modality | Behavioral |
@@ -117,6 +117,12 @@ Settings below come from `config/config.yaml`.
 | Baseline valued / devalued | 62 / 63 |
 | Rapid left / right / withhold | 64 / 65 / 66 |
 | ITI | 70 |
+
+### Reproduction and exports
+
+Each outcome pair appears in both spatial arrangements over the two cycles. The correct key depends on the learned association. The six-card overview is independently shuffled by phase and block, and each devalued pair contains one outcome or stimulus per trained key. All 372 trial rows retain their condition ID. For rapid trials `wrong_key` counts as a response when computing devaluation sensitivity. `omission` means no key was pressed on a valued trial. The last trial row also stores the aggregate `slips_dsi` and `baseline_dsi` as proportions, and `total_points` records training rewards only.
+
+Run the research profile with `python main.py human`. For checks use `psyflow-qa . --config config/config_qa.yaml --no-maturity-update`, then `python main.py sim --config config/config_scripted_sim.yaml` and `python main.py sim --config config/config_sampler_sim.yaml`. Each profile writes its trace under its configured output directory. Use `python -m pytest -q tests` for regression tests.
 
 ## 4. Methods (for academic publication)
 

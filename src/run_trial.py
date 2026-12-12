@@ -4,7 +4,7 @@ from typing import Any
 
 from psyflow import StimUnit, next_trial_id, set_trial_context
 
-from .utils import TrialPlan, training_points
+from .utils import TrialPlan, rapid_outcome, training_points
 
 
 def _context(unit, *, trial_id, block_id, plan, phase, deadline, keys, stim_id, extra=None):
@@ -67,7 +67,8 @@ def _run_training(win, kb, settings, plan, stim_bank, trigger_runtime, trial_id,
     keys = [str(settings.left_key), str(settings.right_key)]
     data: dict[str, Any] = {
         "trial_id": trial_id,
-        "phase": plan.phase,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
         "block_id": block_id,
         **plan.to_dict(),
         "points_before": int(state["points"]),
@@ -161,23 +162,23 @@ def _run_outcome_test(win, kb, settings, plan, stim_bank, trigger_runtime, trial
     keys = [str(settings.left_key), str(settings.right_key)]
     positions = (-5.0, 5.0)
     stimuli = []
-    for side, asset, identity, x in (
-        ("left", plan.left_outcome_asset, plan.left_outcome_id, positions[0]),
-        ("right", plan.right_outcome_asset, plan.right_outcome_id, positions[1]),
+    for asset, identity, x in (
+        (plan.left_outcome_asset, plan.left_outcome_id, positions[0]),
+        (plan.right_outcome_asset, plan.right_outcome_id, positions[1]),
     ):
         stimuli.extend(
             [
                 stim_bank.rebuild("choice_open_box", pos=[x, 0]),
                 stim_bank.rebuild("choice_open_lid", pos=[x, 2.1]),
                 stim_bank.rebuild("choice_fruit_icon", image=asset, pos=[x, 0.3]),
-                stim_bank.get(f"{side}_choice_label"),
             ]
         )
         if identity == plan.devalued_id:
             stimuli.append(stim_bank.rebuild("devalue_mark", pos=[x, 0.3]))
     data: dict[str, Any] = {
         "trial_id": trial_id,
-        "phase": plan.phase,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
         "block_id": block_id,
         **plan.to_dict(),
     }
@@ -235,7 +236,8 @@ def _run_rapid(win, kb, settings, plan, stim_bank, trigger_runtime, trial_id, bl
     keys = [str(settings.left_key), str(settings.right_key)]
     data: dict[str, Any] = {
         "trial_id": trial_id,
-        "phase": plan.phase,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
         "block_id": block_id,
         **plan.to_dict(),
     }
@@ -277,15 +279,7 @@ def _run_rapid(win, kb, settings, plan, stim_bank, trigger_runtime, trial_id, bl
         correct=correct,
         slip=bool(not plan.valued and response is not None),
         omission=bool(plan.valued and response is None),
-        outcome=(
-            "correct_go"
-            if plan.valued and correct
-            else "omission"
-            if plan.valued
-            else "correct_withhold"
-            if correct
-            else "slip"
-        ),
+        outcome=rapid_outcome(plan.valued, response, plan.correct_key),
         points_earned=0,
     )
     _iti(

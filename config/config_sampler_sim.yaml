@@ -1,16 +1,88 @@
 subinfo_fields: [{name: subject_id, type: int, constraints: {min: 101, max: 999, digits: 3}}]
 subinfo_mapping: {subject_id: 被试编号}
 window: {size: [1280, 800], units: deg, screen: 0, bg_color: "#f8fafc", fullscreen: false, monitor_width_cm: 35.5, monitor_distance_cm: 57}
-task: {task_name: Slips-of-Action and Outcome Devaluation Task, save_path: ./outputs/sim_sampler, language: Chinese, voice_name: zh-CN-YunyangNeural, total_blocks: 2, total_trials: 36, trial_per_block: 18, conditions: [training, outcome_devaluation, slips_valued, slips_devalued, baseline_valued, baseline_devalued], key_list: [f, j, space], left_key: f, right_key: j, seed_mode: same_within_sub, random_seed: 79179, training_blocks: 1, training_repetitions_per_stimulus: 1, outcome_test_cycles: 1, rapid_blocks: 2, rapid_repetitions_per_stimulus: 1, overview_positions: [[-6, 1.7], [0, 1.7], [6, 1.7], [-6, -2.3], [0, -2.3], [6, -2.3]], delta: 0.0}
+task: {task_name: Slips-of-Action and Outcome Devaluation Task, save_path: ./outputs/sim_sampler, language: Chinese, voice_name: zh-CN-YunyangNeural, total_blocks: 6, total_trials: 36, trial_per_block: 6, conditions: [training, outcome_devaluation, slips_valued, slips_devalued, baseline_valued, baseline_devalued], key_list: [f, j, space], left_key: f, right_key: j, seed_mode: same_within_sub, random_seed: 79179, training_blocks: 1, training_repetitions_per_stimulus: 1, outcome_test_cycles: 1, rapid_blocks: 2, rapid_repetitions_per_stimulus: 1, overview_positions: [[-6, 1.7], [0, 1.7], [6, 1.7], [-6, -2.3], [0, -2.3], [6, -2.3]], delta: 0.0}
 timing: {training_response_window: 1.0, training_feedback_duration: 0.2, training_iti: 0.1, outcome_response_window: 1.0, outcome_iti: 0.1, devaluation_overview_duration: 0.5, rapid_response_window: 0.9, rapid_iti: 0.1}
 stimuli:
-  instruction: {type: text, font: SimHei, text: "学习水果箱的正确 F/J 按键与箱内水果。\n按空格键开始。", color: "#172033"}
-  training_break: {type: text, font: SimHei, text: "学习区段 {completed}/{total}，积分 {total_points}。按空格键继续。", color: "#172033"}
-  outcome_instruction: {type: text, font: SimHei, text: "选择未被红色 X 标记水果对应的按键。按空格键开始。", color: "#172033"}
-  slips_instruction: {type: text, font: SimHei, text: "箱内结果有价值时按键，贬值时不按键。按空格键开始。", color: "#172033"}
-  baseline_instruction: {type: text, font: SimHei, text: "箱外刺激未标记时按键，标记时不按键。按空格键开始。", color: "#172033"}
-  slips_overview_heading: {type: text, font: SimHei, text: "会扣分的箱内水果", color: "#172033", height: 0.62, pos: [0, 5.1]}
-  baseline_overview_heading: {type: text, font: SimHei, text: "不要回应的箱外水果", color: "#172033", height: 0.62, pos: [0, 5.1]}
+  instruction:
+    type: text
+    font: SimHei
+    text: |-
+      水果箱学习任务
+
+      屏幕中央会出现一个带有水果图案的箱子。请按 F 键尝试从左侧打开，或按 J 键尝试从右侧打开。
+      每个箱子只有一种正确的打开方式。正确时，箱内会出现另一种水果并获得积分；反应越快，积分越高。
+
+      请同时记住：每个箱子的正确按键，以及箱内会出现哪种水果。后续阶段会用到这些关系。
+
+      按空格键开始。
+    color: "#172033"
+    height: 0.54
+    wrapWidth: 24
+    pos: [0, 0]
+  training_break:
+    type: text
+    font: SimHei
+    text: "学习区段 {completed}/{total} 完成\n\n当前积分：{total_points}\n\n请稍作休息，按空格键继续。"
+    color: "#172033"
+    height: 0.62
+    wrapWidth: 22
+    pos: [0, 0]
+  outcome_instruction:
+    type: text
+    font: SimHei
+    text: |-
+      结果贬值测试
+
+      每次会出现两个打开的箱子。两种水果分别由之前的左键或右键反应获得。
+      带红色 X 的水果现在不再值分。
+
+      请按下学习时能够获得未打叉水果的按键。水果在屏幕上的左右位置与按键无关。
+      此阶段不会逐次反馈。
+
+      按空格键开始。
+    color: "#172033"
+    height: 0.56
+    wrapWidth: 24
+    pos: [0, 0]
+  slips_instruction:
+    type: text
+    font: SimHei
+    text: |-
+      行为滑误测试
+
+      每个区段开始时会展示六种“箱内水果”，其中两种带红色 X，表示它们现在会扣分。
+      随后箱子会快速出现：
+      · 如果箱内将出现仍有价值的水果，请按正确的 F 或 J 键；
+      · 如果箱内将出现带 X 的水果，请不要按键。
+
+      测试期间不会显示箱内结果或逐次积分。请快速而准确地作答。
+
+      按空格键开始。
+    color: "#172033"
+    height: 0.54
+    wrapWidth: 24
+    pos: [0, 0]
+  baseline_instruction:
+    type: text
+    font: SimHei
+    text: |-
+      刺激贬值基线测试
+
+      每个区段开始时会展示六种“箱外水果”，其中两种带红色 X。
+      随后箱子会快速出现：
+      · 当前水果在区段开始时未被打叉时，请按学习到的正确 F 或 J 键；
+      · 当前水果在区段开始时被打叉时，请不要按键。
+
+      此阶段检验更新当前规则与抑制反应的能力，也不会提供逐次反馈。
+
+      按空格键开始。
+    color: "#172033"
+    height: 0.54
+    wrapWidth: 24
+    pos: [0, 0]
+  slips_overview_heading: {type: text, font: SimHei, text: "本区段会扣分的箱内水果（请记住红色 X）", color: "#172033", height: 0.62, pos: [0, 5.1]}
+  baseline_overview_heading: {type: text, font: SimHei, text: "本区段不要回应的箱外水果（请记住红色 X）", color: "#172033", height: 0.62, pos: [0, 5.1]}
   closed_box: {type: rect, width: 6.5, height: 5.2, fillColor: "#d7dde5", lineColor: "#475569", lineWidth: 4, pos: [0, 0]}
   box_handle: {type: circle, radius: 0.16, fillColor: "#475569", lineColor: "#475569", pos: [0, -1.75]}
   fruit_icon: {type: image, image: assets/fruits/apple.png, size: [3.0, 3.0], units: deg, pos: [0, 0.25]}
@@ -22,16 +94,23 @@ stimuli:
   choice_open_box: {type: rect, width: 6.2, height: 4.3, fillColor: "#fff7e6", lineColor: "#475569", lineWidth: 4, pos: [-5, 0]}
   choice_open_lid: {type: rect, width: 6.0, height: 0.4, fillColor: "#cbd5e1", lineColor: "#475569", lineWidth: 3, pos: [-5, 2.1]}
   choice_fruit_icon: {type: image, image: assets/fruits/pear.png, size: [2.8, 2.8], units: deg, pos: [-5, 0.3]}
-  left_choice_label: {type: text, font: SimHei, text: "F：左侧反应", color: "#334155", height: 0.48, pos: [-5, -3.35]}
-  right_choice_label: {type: text, font: SimHei, text: "J：右侧反应", color: "#334155", height: 0.48, pos: [5, -3.35]}
-  devalue_mark: {type: text, font: Arial, text: X, color: "#dc2626", height: 3.4, bold: true, pos: [-5, 0.3]}
+  devalue_mark: {type: text, font: Arial, text: "X", color: "#dc2626", height: 3.4, bold: true, pos: [-5, 0.3]}
   overview_card: {type: rect, width: 4.2, height: 3.3, fillColor: "#ffffff", lineColor: "#94a3b8", lineWidth: 2, pos: [-6, 1.7]}
   overview_fruit_icon: {type: image, image: assets/fruits/pear.png, size: [2.4, 2.4], units: deg, pos: [-6, 1.7]}
-  overview_devalue_mark: {type: text, font: Arial, text: X, color: "#dc2626", height: 2.8, bold: true, pos: [-6, 1.7]}
+  overview_devalue_mark: {type: text, font: Arial, text: "X", color: "#dc2626", height: 2.8, bold: true, pos: [-6, 1.7]}
   fixation: {type: text, font: Arial, text: "+", color: "#64748b", height: 0.54, pos: [0, 0]}
-  good_bye: {type: text, font: SimHei, text: "任务完成。总积分 {total_points}，学习正确率 {training_accuracy}，结果测试正确率 {outcome_accuracy}。按空格键退出。", color: "#172033"}
+  good_bye:
+    type: text
+    font: SimHei
+    text: "任务完成\n\n总积分：{total_points}\n学习阶段正确率：{training_accuracy}\n结果贬值测试正确率：{outcome_accuracy}\n\n感谢参与。按空格键退出。"
+    color: "#172033"
+    height: 0.6
+    wrapWidth: 22
+    pos: [0, 0]
+
 triggers:
+  timing: {post_delay_ms: 1}
   map: {experiment_start: 1, block_start: 10, training_choice: 20, training_left: 21, training_right: 22, training_timeout: 23, training_feedback_correct: 30, training_feedback_incorrect: 31, training_feedback_timeout: 32, outcome_choice: 40, outcome_left: 41, outcome_right: 42, outcome_timeout: 43, devaluation_overview: 50, slips_valued: 60, slips_devalued: 61, baseline_valued: 62, baseline_devalued: 63, rapid_left: 64, rapid_right: 65, rapid_withhold: 66, trial_iti: 70, block_end: 90, experiment_end: 99}
   driver: {type: mock, print_codes: true}
   policy: {strict: false}
-sim: {output_dir: outputs/sim_sampler, seed: 79179, participant_id: sim002, session_id: sub-sim002_task-slips-of-action_seed79179, log_path: outputs/sim_sampler/sub-sim002_task-slips-of-action_seed79179_sim_events.jsonl, policy: warn, default_rt_s: 0.05, clamp_rt: true, enable_scaling: true, timing_scale: 0.1, min_frames: 1, responder: {type: responders.task_sampler:TaskSamplerResponder, kwargs: {learning_accuracy: 0.92, valued_response_rate: 0.90, devalued_withhold_rate: 0.86, base_rt_s: 0.18}}}
+sim: {output_dir: outputs/sim_sampler, seed: 79179, participant_id: sim002, session_id: sub-sim002_task-slips-of-action_seed79179, log_path: outputs/sim_sampler/sub-sim002_task-slips-of-action_seed79179_sim_events.jsonl, policy: warn, default_rt_s: 0.05, clamp_rt: true, enable_scaling: true, timing_scale: 0.25, min_frames: 1, responder: {type: responders.task_sampler:TaskSamplerResponder, kwargs: {learning_accuracy: 0.92, valued_response_rate: 0.90, devalued_withhold_rate: 0.86, base_rt_s: 0.045}}}

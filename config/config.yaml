@@ -24,7 +24,6 @@ task:
   voice_enabled: false
   total_blocks: 19
   total_trials: 372
-  trial_per_block: 24
   conditions: [training, outcome_devaluation, slips_valued, slips_devalued, baseline_valued, baseline_devalued]
   key_list: [f, j, space]
   left_key: f
@@ -84,7 +83,7 @@ stimuli:
       每次会出现两个打开的箱子。两种水果分别由之前的左键或右键反应获得。
       带红色 X 的水果现在不再值分。
 
-      请按下过去能够获得“仍有价值”水果的按键。
+      请按下学习时能够获得未打叉水果的按键。水果在屏幕上的左右位置与按键无关。
       此阶段不会逐次反馈。
 
       按空格键开始。
@@ -118,8 +117,8 @@ stimuli:
 
       每个区段开始时会展示六种“箱外水果”，其中两种带红色 X。
       随后箱子会快速出现：
-      · 当前水果没有 X 时，请按学习到的正确 F 或 J 键；
-      · 当前水果带 X 时，请不要按键。
+      · 当前水果在区段开始时未被打叉时，请按学习到的正确 F 或 J 键；
+      · 当前水果在区段开始时被打叉时，请不要按键。
 
       此阶段检验更新当前规则与抑制反应的能力，也不会提供逐次反馈。
 
@@ -141,8 +140,6 @@ stimuli:
   choice_open_box: {type: rect, width: 6.2, height: 4.3, fillColor: "#fff7e6", lineColor: "#475569", lineWidth: 4, pos: [-5, 0]}
   choice_open_lid: {type: rect, width: 6.0, height: 0.4, fillColor: "#cbd5e1", lineColor: "#475569", lineWidth: 3, pos: [-5, 2.1]}
   choice_fruit_icon: {type: image, image: assets/fruits/pear.png, size: [2.8, 2.8], units: deg, pos: [-5, 0.3]}
-  left_choice_label: {type: text, font: SimHei, text: "F：左侧反应", color: "#334155", height: 0.48, pos: [-5, -3.35]}
-  right_choice_label: {type: text, font: SimHei, text: "J：右侧反应", color: "#334155", height: 0.48, pos: [5, -3.35]}
   devalue_mark: {type: text, font: Arial, text: "X", color: "#dc2626", height: 3.4, bold: true, pos: [-5, 0.3]}
   overview_card: {type: rect, width: 4.2, height: 3.3, fillColor: "#ffffff", lineColor: "#94a3b8", lineWidth: 2, pos: [-6, 1.7]}
   overview_fruit_icon: {type: image, image: assets/fruits/pear.png, size: [2.4, 2.4], units: deg, pos: [-6, 1.7]}
@@ -185,4 +182,4 @@ triggers:
     experiment_end: 99
   driver: {type: mock, print_codes: true}
   policy: {strict: false}
-  timing: {post_delay_s: 0.001}
+  timing: {post_delay_ms: 1}

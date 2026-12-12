@@ -54,6 +54,9 @@ class TrialPlan:
     left_outcome_asset: str = ""
     right_outcome_asset: str = ""
 
+    def __str__(self):
+        return self.condition_id
+
     def to_dict(self) -> dict[str, Any]:
         payload = asdict(self)
         payload["value_state"] = (
@@ -87,20 +90,14 @@ def build_mapping(subject_id: Any, *, seed: int, left_key: str, right_key: str) 
 
 def _shuffle_without_immediate_repeat(items: Iterable[FruitPair], rng: random.Random) -> list[FruitPair]:
     pool = list(items)
-    rng.shuffle(pool)
-    for index in range(1, len(pool)):
-        if pool[index].stimulus_id == pool[index - 1].stimulus_id:
-            swap = next(
-                (
-                    candidate
-                    for candidate in range(index + 1, len(pool))
-                    if pool[candidate].stimulus_id != pool[index - 1].stimulus_id
-                ),
-                None,
-            )
-            if swap is not None:
-                pool[index], pool[swap] = pool[swap], pool[index]
-    return pool
+    # Restart the permutation if the final pair would repeat.
+    if len({p.stimulus_id for p in pool}) < 2 and len(pool) > 1:
+        raise ValueError("At least two distinct fruits are required")
+    for _ in range(1000):
+        rng.shuffle(pool)
+        if all(a != b for a, b in zip(pool, pool[1:])):
+            return pool
+    raise ValueError("Unable to avoid immediate repeats")
 
 
 def make_training_plans(
@@ -144,7 +141,13 @@ def make_outcome_test_plans(
     for index, pair in enumerate(right_pairs):
         base.append((left_pairs[(index + 1) % len(left_pairs)], pair, pair))
     rng = random.Random(int(seed) + 7901)
-    trials = base * int(cycles)
+    # Reverse each pair on its second presentation. Display side cannot
+    # identify the trained action or predict which outcome remains valued.
+    trials = [
+        (b, a, devalued) if (cycle + i) % 2 else (a, b, devalued)
+        for cycle in range(int(cycles))
+        for i, (a, b, devalued) in enumerate(base)
+    ]
     rng.shuffle(trials)
     plans = []
     for index, (left_pair, right_pair, devalued_pair) in enumerate(trials):
@@ -156,6 +159,7 @@ def make_outcome_test_plans(
                 trial_index=index,
                 condition_id=f"outcome_t{index + 1:02d}_devalue_{devalued_pair.outcome_id}",
                 correct_key=correct_key,
+                outcome_id=(right_pair if devalued_pair == left_pair else left_pair).outcome_id,
                 valued=True,
                 devalued_id=devalued_pair.outcome_id,
                 left_outcome_id=left_pair.outcome_id,
@@ -170,7 +174,7 @@ def make_outcome_test_plans(
 def devaluation_sets(ids: list[str], block_count: int) -> list[tuple[str, str]]:
     if len(ids) != 6:
         raise ValueError("Slips-of-action task requires exactly six identities")
-    pattern = ((0, 1), (2, 3), (4, 5), (0, 2), (1, 4), (3, 5))
+    pattern = ((0, 1), (2, 3), (4, 5), (0, 3), (2, 5), (4, 1))
     return [
         (ids[first], ids[second])
         for first, second in (pattern[index % len(pattern)] for index in range(int(block_count)))
@@ -212,6 +216,20 @@ def make_rapid_plans(
     return plans
 
 
+def overview_order(mapping, phase, block_index, seed):
+    order = list(mapping)
+    random.Random(seed + 3011 * block_index + (473 if phase == "slips" else 479)).shuffle(order)
+    return order
+
+
+def rapid_outcome(valued, response, trained_key):
+    if not valued:
+        return "correct_withhold" if response is None else "slip"
+    if response is None:
+        return "omission"
+    return "correct_go" if response == trained_key else "wrong_key"
+
+
 def training_points(rt: float | None, correct: bool) -> int:
     if not correct or rt is None:
         return 0
@@ -229,7 +247,7 @@ def training_points(rt: float | None, correct: bool) -> int:
 def summarize(rows: list[dict[str, Any]]) -> dict[str, float]:
     def rate(items: list[dict[str, Any]], field: str) -> float:
         return (
-            sum(bool(item.get(field)) for item in items) / len(items)
+            sum(str(item.get(field)).lower() == "true" for item in items) / len(items)
             if items
             else 0.0
         )

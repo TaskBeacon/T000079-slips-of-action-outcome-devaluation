@@ -19,7 +19,6 @@
 | `rapid_iti` | `timing.rapid_iti` | `1.0 s` | `W2146676986` | Explicit 1 s intertrial interval | `direct` | No trial-wise feedback. |
 | `devalued_per_block` | `src.utils.devaluation_sets` | `2 of 6` | `W2146676986` | Two outcomes carry red crosses at each block start | `direct` | Six-block schedule devalues every identity twice. |
 | `test_order` | `main.py test_order` | `slips/baseline counterbalanced` | `W2086685463` | Slips and stimulus-devaluation baseline tests are compared as matched phases | `adapted` | Participant ID parity sets order deterministically. |
-| `standard_only` | `task.variant` | `six standard S-R-O pairs` | `W2785310965` | Appetitive slips-of-action work isolates standard discriminations | `adapted` | Avoids congruent/incongruent associative conflicts in the reusable baseline task. |
+| `standard_only` | `src.utils.build_mapping` | `six standard S-R-O pairs` | `W2785310965` | Appetitive slips-of-action work isolates standard discriminations | `adapted` | Avoids congruent/incongruent associative conflicts in the reusable baseline task. |
 | `difference_score` | `src.utils.summarize` | `valued response rate − devalued response rate` | `W2086685463` | Slips-of-action difference score definition | `direct` | Computed separately for slips and baseline. |
 | `response_keys` | `task.left_key`, `task.right_key` | `F`, `J` | `W2146676986` | Original used spatial left/right keys (`z`/`m`) | `adapted` | F/J preserve spatial separation on modern keyboards. |
-
